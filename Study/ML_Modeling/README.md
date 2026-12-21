@@ -3,8 +3,8 @@
 타이타닉 데이터셋으로 **Gradient Boosting → XGBoost → CatBoost**를 차례로 공부하는 Colab 노트북 모음입니다.
 원리를 직접 구현해 보는 것부터 시작해서, 각 라이브러리의 특징(결측치 처리, 조기 종료, 범주형 변수 처리, 모델 해석)을 실습합니다.
 
-| 노트북 | 핵심 주제 | Colab |
-|---|---|---|
+| 노트북 | 핵심 주제 |
+|---|---|
 | [`GradientBoosting.ipynb`](GradientBoosting.ipynb) | 부스팅 원리를 numpy로 직접 구현하고 sklearn 결과와 비교 |
 | [`XGBoost.ipynb`](XGBoost.ipynb) | 결측치 자동 처리, 조기 종료, 정규화 파라미터, SHAP |
 | [`CatBoost.ipynb`](CatBoost.ipynb) | 원-핫 없이 범주형 변수 그대로 사용, Ordered Boosting, 대칭 트리 |
