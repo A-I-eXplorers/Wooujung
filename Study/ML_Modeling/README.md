@@ -5,10 +5,9 @@
 
 | 노트북 | 핵심 주제 | Colab |
 |---|---|---|
-| [`GradientBoosting.ipynb`](GradientBoosting.ipynb) | 부스팅 원리를 numpy로 직접 구현하고 sklearn 결과와 비교 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/A-I-eXplorers/Wooujung/blob/main/GradientBoosting.ipynb) |
-| [`XGBoost.ipynb`](XGBoost.ipynb) | 결측치 자동 처리, 조기 종료, 정규화 파라미터, SHAP | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/A-I-eXplorers/Wooujung/blob/main/XGBoost.ipynb) |
-| [`CatBoost.ipynb`](CatBoost.ipynb) | 원-핫 없이 범주형 변수 그대로 사용, Ordered Boosting, 대칭 트리 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/A-I-eXplorers/Wooujung/blob/main/CatBoost.ipynb) |
-
+| [`GradientBoosting.ipynb`](GradientBoosting.ipynb) | 부스팅 원리를 numpy로 직접 구현하고 sklearn 결과와 비교 |
+| [`XGBoost.ipynb`](XGBoost.ipynb) | 결측치 자동 처리, 조기 종료, 정규화 파라미터, SHAP |
+| [`CatBoost.ipynb`](CatBoost.ipynb) | 원-핫 없이 범주형 변수 그대로 사용, Ordered Boosting, 대칭 트리 |
 > 📚 **추천 학습 순서:** GradientBoosting → XGBoost → CatBoost
 > 기본 원리를 먼저 이해한 뒤, 각 라이브러리가 무엇을 개선했는지 비교하며 보면 좋습니다.
 
